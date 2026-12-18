@@ -5,6 +5,7 @@
   <a href="https://muhammadhamza.io"><img src="https://img.shields.io/badge/Portfolio-muhammadhamza.io-2ea44f?style=flat&logo=firefox&logoColor=white" alt="Portfolio"></a>
   <a href="https://rn-size-check-web.vercel.app"><img src="https://img.shields.io/badge/rn--size--check-Website-2ea44f?style=flat&logo=react&logoColor=white" alt="rn-size-check website"></a>
   <a href="https://www.linkedin.com/in/muhammadhamza247/"><img src="https://img.shields.io/badge/LinkedIn-muhammadhamza247-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://x.com/hafizhamzadev"><img src="https://img.shields.io/badge/X-%40hafizhamzadev-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
   <a href="mailto:hello@muhammadhamza.io"><img src="https://img.shields.io/badge/Email-hello%40muhammadhamza.io-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://www.npmjs.com/package/rn-size-check"><img src="https://img.shields.io/badge/npm-rn--size--check-CB3837?style=flat&logo=npm&logoColor=white" alt="rn-size-check on npm"></a>
   <img src="https://img.shields.io/badge/Based%20in-Faisalabad%2C%20Pakistan-2ea44f?style=flat" alt="Faisalabad, Pakistan">
@@ -21,6 +22,7 @@ I'm an AI product engineer with 3+ years of experience building web and mobile p
 
 - 🌐 Portfolio: **[muhammadhamza.io](https://muhammadhamza.io)**
 - 📦 rn-size-check: **[Website](https://rn-size-check-web.vercel.app)** · **[npm](https://www.npmjs.com/package/rn-size-check)** · **[GitHub](https://github.com/MuhammadHamza47/rn-size-check)**
+- 🧾 npm author: **[~m-hamza](https://www.npmjs.com/~m-hamza)** · X: **[@hafizhamzadev](https://x.com/hafizhamzadev)**
 - 📱 Shipped React Native apps to the **Google Play Store** and **Apple App Store**, handling signing, deep links, and store releases end to end
 - 🧩 Built modules for **B2B SaaS platforms** in React and TypeScript, working with backend teams on APIs and data models
 - 🤖 Put **AI features into production**: LLM chat assistants, AI deal valuation and lead scoring, image embeddings with vector search, and on-device pose estimation that counts reps and speaks LLM-written corrections
@@ -63,7 +65,7 @@ Client products, described by what they do rather than by name. Happy to go thro
 ## Personal projects
 
 - **[Portfolio](https://muhammadhamza.io):** my engineering portfolio with case studies and product work. *Next.js, TypeScript*
-- **[rn-size-check](https://github.com/MuhammadHamza47/rn-size-check)** ([website](https://rn-size-check-web.vercel.app) · [npm](https://www.npmjs.com/package/rn-size-check)): React Native Android size analyzer that shows what takes space and how many MB each fix saves. *TypeScript, Node.js, React, Vite*
+- **[rn-size-check](https://github.com/MuhammadHamza47/rn-size-check)** ([website](https://rn-size-check-web.vercel.app) · [npm](https://www.npmjs.com/package/rn-size-check) · [author](https://www.npmjs.com/~m-hamza)): React Native Android size analyzer that shows what takes space and how many MB each fix saves. *TypeScript, Node.js, React, Vite*
 - **PhysioCoach AI:** physiotherapy coaching. The patient app counts reps and scores form with on-device pose estimation (MediaPipe), and speaks LLM-written corrections in real time. The clinician dashboard has a program builder and AI-written weekly reports. *React Native, Next.js, FastAPI, MediaPipe, Groq (Llama, Whisper)*
 - Earlier: [Organic e-commerce store](https://organicopk.vercel.app) (Next.js, Firebase) · [CRM app](https://basic-crm-lemon.vercel.app/login) (React, Node.js, MongoDB) · [Doctor appointment system](https://doctor-appoinment-system-indol.vercel.app)
 
@@ -91,7 +93,7 @@ Client products, described by what they do rather than by name. Happy to go thro
 
 ## Let's talk
 
-**I'm open to new roles** as an AI product engineer, React Native, or full-stack developer (remote, or on-site in Faisalabad, Lahore or Islamabad). I'm also happy to talk about developer tools. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhammadhamza247/) or [email](mailto:hello@muhammadhamza.io).
+**I'm open to new roles** as an AI product engineer, React Native, or full-stack developer (remote, or on-site in Faisalabad, Lahore or Islamabad). I'm also happy to talk about developer tools. The fastest way to reach me is [LinkedIn](https://www.linkedin.com/in/muhammadhamza247/), [X](https://x.com/hafizhamzadev), or [email](mailto:hello@muhammadhamza.io).
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MuhammadHamza47&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views">
