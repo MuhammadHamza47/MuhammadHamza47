@@ -4,6 +4,7 @@
 <p align="center">
   <a href="https://muhammadhamza.io"><img src="https://img.shields.io/badge/Portfolio-muhammadhamza.io-2ea44f?style=flat&logo=firefox&logoColor=white" alt="Portfolio"></a>
   <a href="https://rn-size-check-web.vercel.app"><img src="https://img.shields.io/badge/rn--size--check-Website-2ea44f?style=flat&logo=react&logoColor=white" alt="rn-size-check website"></a>
+  <a href="https://snipstudy.vercel.app"><img src="https://img.shields.io/badge/SnipStudy-Live%20App-2ea44f?style=flat&logo=youtube&logoColor=white" alt="SnipStudy"></a>
   <a href="https://www.linkedin.com/in/muhammadhamza247/"><img src="https://img.shields.io/badge/LinkedIn-muhammadhamza247-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://x.com/hafizhamzadev"><img src="https://img.shields.io/badge/X-%40hafizhamzadev-000000?style=flat&logo=x&logoColor=white" alt="X"></a>
   <a href="mailto:hello@muhammadhamza.io"><img src="https://img.shields.io/badge/Email-hello%40muhammadhamza.io-D14836?style=flat&logo=gmail&logoColor=white" alt="Email"></a>
@@ -66,8 +67,15 @@ Client products, described by what they do rather than by name. Happy to go thro
 
 - **[Portfolio](https://muhammadhamza.io):** my engineering portfolio with case studies and product work. *Next.js, TypeScript*
 - **[rn-size-check](https://github.com/MuhammadHamza47/rn-size-check)** ([website](https://rn-size-check-web.vercel.app) · [npm](https://www.npmjs.com/package/rn-size-check) · [author](https://www.npmjs.com/~m-hamza)): React Native Android size analyzer that shows what takes space and how many MB each fix saves. *TypeScript, Node.js, React, Vite*
+- **[SnipStudy](https://snipstudy.vercel.app)** ([case study](https://muhammadhamza.io/work/snipstudy)): AI micro-learning platform that turns YouTube lectures into summaries, offline-first SM-2 flashcards, quizzes, and audio recaps on web and Android. *Next.js, React Native CLI, Node.js, FastAPI, MMKV*
 - **PhysioCoach AI:** physiotherapy coaching. The patient app counts reps and scores form with on-device pose estimation (MediaPipe), and speaks LLM-written corrections in real time. The clinician dashboard has a program builder and AI-written weekly reports. *React Native, Next.js, FastAPI, MediaPipe, Groq (Llama, Whisper)*
 - Earlier: [Organic e-commerce store](https://organicopk.vercel.app) (Next.js, Firebase) · [CRM app](https://basic-crm-lemon.vercel.app/login) (React, Node.js, MongoDB) · [Doctor appointment system](https://doctor-appoinment-system-indol.vercel.app)
+
+## Engineering notes
+
+- [Building an Offline-First SM-2 Sync Engine in React Native](https://muhammadhamza.io/blog/offline-first-sync-engine-react-native-mmkv)
+- [Extracting YouTube Transcripts on Render Without Getting IP-Blocked](https://muhammadhamza.io/blog/youtube-transcripts-cloud-hosts-render-supadata)
+- [Building a Zero-Downtime Multi-Provider LLM Router in FastAPI](https://muhammadhamza.io/blog/zero-downtime-free-tier-llm-router-fastapi)
 
 ## Tech I use
 
